@@ -1,6 +1,6 @@
 # Projeto Lógico de Banco de Dados – E-commerce
 
-Este repositório contém a implementação do **projeto lógico de banco de dados para um cenário de e-commerce**, desenvolvido como parte do desafio de projeto da **DIO – Formação SQL Database Specialist**.
+Este repositório contém a implementação do projeto lógico de banco de dados para um cenário de e-commerce, desenvolvido como parte do desafio de projeto da DIO – Formação SQL Database Specialist.
 
 O objetivo é modelar e implementar, em SQL, um esquema relacional que atenda aos requisitos de um e-commerce, incluindo clientes PF/PJ, pedidos, pagamentos, fornecedores, vendedores e controle de entregas.
 
@@ -41,7 +41,7 @@ Além da modelagem, o projeto inclui:
 
 ## 🧱 Modelo lógico – Visão geral
 
-> 🔎 Se quiser, você pode gerar uma imagem do diagrama a partir deste modelo e adicioná-la em `docs/diagram.png`, por exemplo.
+> Se quiser, você pode gerar uma imagem do diagrama a partir deste modelo e adicioná-la em `docs/diagram.png`, por exemplo.
 
 ### Diagrama conceitual (Mermaid)
 
@@ -181,8 +181,3 @@ erDiagram
         datetime dt_envio
         datetime dt_entrega
     }
-/
-├── Schema_Ecommerce.sql   # Script de criação do banco e das tabelas (DDL)
-├── Populate_ecommerce.sql     # Script de inserção de dados de exemplo (DML)
-├── Queries_Ecommerce.sql         # Consultas SQL para análise do modelo
-└── README.md           # Este arquivo
