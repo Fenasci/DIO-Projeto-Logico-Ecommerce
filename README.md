@@ -41,8 +41,6 @@ Além da modelagem, o projeto inclui:
 
 ## 🧱 Modelo lógico – Visão geral
 
-> Se quiser, você pode gerar uma imagem do diagrama a partir deste modelo e adicioná-la em `docs/diagram.png`, por exemplo.
-
 ### Diagrama conceitual (Mermaid)
 
 Abaixo um diagrama em Mermaid que representa as principais entidades e relacionamentos do modelo lógico:
@@ -51,6 +49,15 @@ Abaixo um diagrama em Mermaid que representa as principais entidades e relaciona
 erDiagram
     CLIENTE ||--o| CLIENTE_PF : "especialização"
     CLIENTE ||--o| CLIENTE_PJ : "especialização"
+    ...
+    ENTREGA {
+        int id_entrega PK
+        int id_pedido FK
+        enum status_entrega
+        varchar codigo_rastreio
+        datetime dt_envio
+        datetime dt_entrega
+    }
     CLIENTE ||--o{ ENDERECO : possui
     CLIENTE ||--o{ PAGAMENTO : "possui formas"
     CLIENTE ||--o{ PEDIDO : realiza
