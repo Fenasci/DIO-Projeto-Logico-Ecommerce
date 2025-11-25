@@ -8,7 +8,7 @@ O objetivo é modelar e implementar, em SQL, um esquema relacional que atenda ao
 
 ## 🎯 Objetivos do desafio
 
-A partir do modelo conceitual apresentado na formação, foram aplicados os seguintes refinamentos pro cenário de e-commerce:
+A partir do modelo conceitual apresentado na formação, foram aplicados os seguintes refinamentos para o cenário de e-commerce:
 
 - **Cliente PJ e PF**  
   - Uma conta de cliente pode ser **Pessoa Física (PF)** ou **Pessoa Jurídica (PJ)**, mas não pode ter as duas informações ao mesmo tempo.
